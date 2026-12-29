@@ -1,0 +1,24 @@
+{
+  "name": "private-agent-payment-receipts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pre-mainnet preview: signed receipts for private x402 stealth payments, bound to ERC-8004 agent identity.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "demo": "tsx demo/run.ts",
+    "vectors": "tsx scripts/write-vectors.ts",
+    "build:contracts": "forge build"
+  },
+  "dependencies": {
+    "@noble/curves": "1.9.8",
+    "@noble/hashes": "1.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
